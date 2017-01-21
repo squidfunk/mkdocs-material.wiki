@@ -1,1 +1,1 @@
-This Wiki is meant for user contributions, tweaks and tips on using Material for MkDocs.
+This Wiki is meant for user contributions, tweaks and tips on using Material for MkDocs. Please post your contributions under [Tweaks](tweaks).
