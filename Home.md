@@ -1,0 +1,1 @@
+This Wiki is meant for user contributions, tweaks and tips on using Material for MkDocs.
